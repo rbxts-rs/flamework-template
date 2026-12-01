@@ -1,11 +1,11 @@
 {
 	"bin": "rbxtsc-fw",
-	"version": "0.1.2",
-	"config": "e6c0ab2c42c5b665bd39e27aec0ce2f680dc548b22f0341f6bb532f8b8085170",
+	"version": "0.1.4",
+	"config": "c01b9efd630d13578428d04f8506505c10c870459d862718fd65e5fa75bede19",
 	"binaries": {
 		"x86_64-pc-windows-msvc": {
-			"url": "https://github.com/rbxts-rs/flamework-rs/releases/download/v0.1.2/flamework-rs-0.1.2-windows-x64.zip",
-			"sha256": "f92321bccdc0d2668f8953e2c6c837861e1f0e9932e113cc54d2b10bd7ba3429"
+			"url": "https://github.com/rbxts-rs/flamework-rs/releases/download/v0.1.4/flamework-rs-0.1.4-windows-x64.zip",
+			"sha256": "34a1ecee60b2946960d669e451ffea213632cbdfcc7d126c96b61d96ee0ec109"
 		}
 	}
 }
