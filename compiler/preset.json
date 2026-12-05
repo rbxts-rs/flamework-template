@@ -1,7 +1,7 @@
 {
 	"bin": "rbxtsc-fw",
-	"version": "0.1.4",
-	"config": "c01b9efd630d13578428d04f8506505c10c870459d862718fd65e5fa75bede19",
+	"version": "0.1.5",
+	"config": "bf99adae6cdd53282b9caf3224e2cf1d51b1a2eeccd0c3cb383aa7eeefbeee8a",
 	"binaries": {
 		"x86_64-pc-windows-msvc": {
 			"url": "https://github.com/rbxts-rs/flamework-rs/releases/download/v0.1.4/flamework-rs-0.1.4-windows-x64.zip",
