@@ -6,8 +6,8 @@ transformer compiled in ([flamework-rs](https://github.com/rbxts-rs/flamework-rs
 Flamework's core, components and networking; a small coin example shows each part, to be replaced
 with your game.
 
-**Windows x64 prebuilt only for now:** flamework-rs releases `rbxtsc-fw` for Windows x64 alone. On
-another platform the first build compiles it with Rust (below), which is untested there.
+**Platforms:** Windows x64 downloads the prebuilt `rbxtsc-fw`; Linux and macOS (x64 and arm64)
+build it from source with Rust on the first build ([The compiler](#the-compiler)).
 
 ## Install
 
@@ -40,11 +40,16 @@ the first build puts the binary in `compiler/bin/` (git-ignored).
 
 - **Windows x64:** the launcher downloads the prebuilt `rbxtsc-fw` of the flamework-rs release that
   `compiler/` matches (a few seconds, its sha256 checked).
-- **Another platform**, or a changed `compiler/` (a plugin added, a version moved): there is no
-  prebuilt binary for it, so it is built with Rust. On a terminal the launcher asks first
-  (`Build it with Rust now?`); `node compiler/rbxtsc.mjs --build` builds without asking. It needs
-  [rustup](https://rustup.rs), which installs the Rust version `compiler/rust-toolchain.toml` names
-  by itself; a clean build takes a few minutes.
+- **Linux and macOS (x64 and arm64)**, or a changed `compiler/` (a plugin added, a version moved):
+  releases have no prebuilt binary for it, so the launcher builds `rbxtsc-fw` from source with Rust,
+  a few minutes once per compiler version. On a terminal it asks first (`Build it with Rust now?`);
+  `RBXTSC_BUILD=1`, or `node compiler/rbxtsc.mjs --build`, builds without asking. That needs
+  [rustup](https://rustup.rs) (it installs the Rust version `compiler/rust-toolchain.toml` names by
+  itself) and a C and C++ compiler, plus CMake on Linux and macOS (`compiler/README.md`, "Building
+  with Rust", lists them per platform).
+- **Checked so far:** on Linux x64, a clean container with only those installed builds the
+  template's compiler from source and then the project, with output identical to Windows. macOS (x64
+  and arm64) is cross-compiled and linked here; the macOS builds have not been run on a Mac yet.
 
 `node compiler/rbxtsc.mjs --where` shows the binary, whether it is up to date, and the config hash.
 `compiler/README.md` covers the launcher, adding a plugin and changing versions.
@@ -56,7 +61,7 @@ the first build puts the binary in `compiler/bin/` (git-ignored).
 
 | `rbxtsc-fw` (flamework-rs) | `@flamework-experimental/*` |
 | -------------------------- | --------------------------- |
-| 0.1.0, 0.1.1, 0.1.2, 0.1.4 | 2.0.0-beta.1                |
+| 0.1.0–0.1.2, 0.1.4, 0.1.5 | 2.0.0-beta.1               |
 
 Upgrade them together: `compiler/` (`compiler/README.md`, "Changing versions"), every
 `@flamework-experimental/*` package in `package.json` (all share one version), and the Claude Code
