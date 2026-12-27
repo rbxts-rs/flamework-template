@@ -4,8 +4,8 @@
 	"config": "0e2f9cf04ec4b98bfff9c849e0e4c572d84bbc09807626200634cb930bb993ac",
 	"binaries": {
 		"x86_64-pc-windows-msvc": {
-			"url": "https://github.com/rbxts-rs/flamework-rs/releases/download/v0.1.5/flamework-rs-0.1.5-windows-x64.zip",
-			"sha256": "640e74242fd13f251866b66db3b8f1044f132d53f33d1a73da2f7f15f39bba8d"
+			"url": "https://github.com/rbxts-rs/flamework-rs/releases/download/v0.1.6/flamework-rs-0.1.6-windows-x64.zip",
+			"sha256": "cee4a386ca407248177138a0478a60cfdeb8272d1c0f8d31c769d09ad6f4e36f"
 		}
 	}
 }
